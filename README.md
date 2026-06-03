@@ -13,6 +13,62 @@ This project demonstrates **best practices for Android app development**, includ
 
 ---
 
+# 📱 Contacts Manager App (MVVM + Room Database)
+
+---
+
+<!-- ## 📸 Screenshots
+
+### Home Screen
+
+![Home Screen](<app/src/main/res/images/Screenshot%20(4670).png>)
+
+### Contact Details
+
+![Add Contact](<app/src/main/res/images/Screenshot%20(4666).png>)
+
+### Delete Contact Dialog
+
+![Delete Dialog](<app/src/main/res/images/Screenshot%20(4667).png>)
+
+### Add Contact
+
+![Contact Details](<app/src/main/res/images/Screenshot%20(4668).png>)
+
+### Contacts Database:
+
+![Contact Details](<app/src/main/res/images/Screenshot%20(4669).png>)
+
+--- -->
+
+<h1 align="center">📱 Contacts Manager App</h1>
+
+<p align="center">
+Modern Android Contacts Manager using MVVM + Room Database
+</p>
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="app/src/main/res/images/Screenshot (4670).png" width="220"/>
+  <img src="app/src/main/res/images/Screenshot (4666).png" width="220"/>
+  <img src="app/src/main/res/images/Screenshot (4667).png" width="220"/>
+</p>
+
+<p align="center">
+  <img src="app/src/main/res/images/Screenshot (4668).png" width="220"/>
+  <img src="app/src/main/res/images/Screenshot (4669).png" width="700"/>
+</p>
+
+<p align="center">
+  <b>Home</b> • 
+  <b>Details</b> • 
+  <b>Delete Dialog</b> • 
+  <b>Add Contact</b>
+</p>
+
+---
+
 # ✨ Features
 
 ### 📇 Contact Management
